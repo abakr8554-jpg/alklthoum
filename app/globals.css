@@ -1446,7 +1446,7 @@ html[lang='ar'] .footer-links span {
 
 /* ─── Company Detail ──────────────────────────────────────── */
 .company-hero {
-  position: relative; height: 480px; display: flex; align-items: flex-end;
+  position: relative; min-height: 480px; display: flex; align-items: flex-end;
   overflow: hidden; color: #f3f1e8; margin-top: 0;
 }
 .company-hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
