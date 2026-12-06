@@ -9,6 +9,13 @@ function parseJson<T>(raw: string, fallback: T): T {
   }
 }
 
+// Old CMS rows point at the illustrated SVG placeholders; serve the real photo instead.
+const PHOTO_COVERS = new Set(['shaza', 'kalthoum-farms', 'fresh-fruit', 'sona-plast', 'diamond', 'kayra-tarim', 'sona-drip'])
+function upgradeCover(src: string) {
+  const m = /^\/covers\/([a-z-]+)\.svg$/.exec(src)
+  return m && PHOTO_COVERS.has(m[1]) ? `/covers/${m[1]}.webp` : src
+}
+
 export function mapCompany(row: {
   id: string
   slug: string
@@ -38,7 +45,7 @@ export function mapCompany(row: {
     description: row.description,
     descriptionAr: row.descriptionAr,
     logo: row.logo,
-    coverImage: row.coverImage,
+    coverImage: upgradeCover(row.coverImage),
     services: parseJson(row.servicesJson, []),
     contact: {
       email: row.email,

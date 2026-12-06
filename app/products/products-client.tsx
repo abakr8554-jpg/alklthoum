@@ -236,7 +236,7 @@ export default function ProductsClient({ products }: { products: Product[] }) {
         <div
           className="page-hero-bg"
           style={{
-            backgroundImage: "url('/covers/products.svg')",
+            backgroundImage: "url('/covers/products.webp')",
           }}
         />
         <div className="page-hero-overlay" />

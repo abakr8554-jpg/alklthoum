@@ -140,7 +140,7 @@ export const companies: Company[] = [
       'مزرعة شذى الحية — إنتاج زراعي متميز وتجارب مزرعية حية ضمن منظومة مجموعة الكلثوم.',
     logo: '/logos/clean/shaza.png',
     coverImage:
-      '/covers/shaza.svg',
+      '/covers/shaza.webp',
     services: [
       {
         title: 'Live Farm Production',
@@ -170,7 +170,7 @@ export const companies: Company[] = [
       'من البذرة حتى الثمرة… رحلة تبدأ بالجودة وتنتهي بمنتج نفخر به. تُعد مزارع الكلثوم الزراعية أحد أذرع المجموعة في مجال الإنتاج الزراعي، حيث نحرص على تقديم محاصيل عالية الجودة من خلال اختيار أفضل الأصناف والبذور، وتطبيق أحدث أساليب الزراعة والري والتغذية، مع المتابعة المستمرة للمحاصيل حتى الحصاد والتجهيز. نعمل وفق معايير دقيقة تضمن إنتاجية متميزة وجودة تلبي متطلبات الأسواق المحلية والتصديرية.',
     logo: '/logos/clean/kalthoum-farms.png',
     coverImage:
-      '/covers/kalthoum-farms.svg',
+      '/covers/kalthoum-farms.webp',
     services: [
       {
         title: 'Hybrid Seeds',
@@ -234,7 +234,7 @@ export const companies: Company[] = [
       'فريش فروت شركة زراعية رائدة مقرها بيروت، تعمل في جميع القارات — آسيا وأفريقيا وأمريكا وأوروبا. بالتزامنا القوي بالابتكار والاستدامة، نتخصص في توفير بذور عالية الجودة وأسمدة وبلاستيك زراعي للصوب وأدوات ري وبيتموس — كلها مختارة بعناية لتلبية احتياجات الأسواق العالمية المتنوعة. رسالتنا هي تمكين المزارعين بتقديم أفضل المنتجات والحلول الزراعية لهم، ومساعدتهم على زيادة إنتاجيتهم وتجاوز التحديات في صناعة دائمة التطور. نقف بجانب المزارع في كل مرحلة، من اختيار البذرة حتى الحصاد، عبر توفير بذور متأقلمة مع المناخ وأسمدة متطورة وتقنيات ري فعّالة لتحقيق إنتاجية أعلى وجودة محاصيل أفضل وزراعة مستدامة.',
     logo: '/logos/clean/fresh-fruit.png',
     coverImage:
-      '/covers/fresh-fruit.svg',
+      '/covers/fresh-fruit.webp',
     services: [
       {
         title: 'Fresh Produce',
@@ -269,7 +269,7 @@ export const companies: Company[] = [
       'مصنع سونا بلاست لتصنيع جميع أنواع الأغشية البلاستيكية الزراعية وأنابيب الري بالتنقيط. يعمل بآلات عالمية مزودة بأحدث التقنيات الأوروبية لتلبية احتياجات عملائنا لجميع المحاصيل.',
     logo: '/logos/clean/sona-plast.png',
     coverImage:
-      '/covers/sona-plast.svg',
+      '/covers/sona-plast.webp',
     services: [
       {
         title: 'Agricultural Films',
@@ -305,7 +305,7 @@ export const companies: Company[] = [
       'ضمن مجموعة الكلثوم الزراعية، وبخبرة تمتد لأكثر من ثلاثة عقود، تواصل شركة ديموند ريادتها في تقديم حلول الأسمدة المتطورة، من خلال تطوير تركيبات مبتكرة تلائم مختلف البيئات الزراعية، مع التزام راسخ بالجودة والاستدامة، لنكون الشريك الموثوق في تحقيق نمو وإنتاجية مستدامة.',
     logo: '/logos/clean/diamond.png',
     coverImage:
-      '/covers/diamond.svg',
+      '/covers/diamond.webp',
     services: [
       {
         title: 'Soluble NPK Series',
@@ -350,7 +350,7 @@ export const companies: Company[] = [
     description: 'Specialized agricultural solutions and products for optimal crop yield.',
     descriptionAr: 'حلول ومنتجات زراعية متخصصة للحصول على أفضل محصول زراعي.',
     logo: '/logos/clean/logo-1.png',
-    coverImage: '/covers/kayra-tarim.svg',
+    coverImage: '/covers/kayra-tarim.webp',
     services: [
       {
         title: 'Crop Enhancement',
@@ -373,7 +373,7 @@ export const companies: Company[] = [
     descriptionAr:
       'سونا دريب لتصنيع جميع أنواع أنابيب الري بالتنقيط. تعمل بآلات عالمية مزودة بأحدث التقنيات الأوروبية لتلبية احتياجات عملائنا لجميع المحاصيل.',
     logo: '/logos/clean/logo-2.png',
-    coverImage: '/covers/sona-drip.svg',
+    coverImage: '/covers/sona-drip.webp',
     services: [
       {
         title: 'Irrigation Solutions',
