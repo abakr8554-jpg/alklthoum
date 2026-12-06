@@ -22,6 +22,12 @@ const nextConfig = {
         destination: '/images/hero-headquarters.webp',
         permanent: true,
       },
+      // Articles replaced in Dec 2026 — keep old shared links working.
+      ...['smart-farming-egypt-2026', 'greenhouse-plastics-guide', 'together-we-make-the-future'].map((slug) => ({
+        source: `/blog/${slug}`,
+        destination: '/blog',
+        permanent: false,
+      })),
     ]
   },
 

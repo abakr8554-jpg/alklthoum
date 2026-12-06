@@ -58,8 +58,8 @@ export default function ArticleClient({ article }: { article: Article }) {
           {(isAr ? article.excerptAr : article.excerpt) && (
             <p className="blog-article-lead">{isAr ? article.excerptAr : article.excerpt}</p>
           )}
-          {body.map((para, i) => (
-            <p key={i}>{para}</p>
+          {body.map((block, i) => (
+            <ArticleBlock key={i} block={block} />
           ))}
         </div>
       </article>
@@ -67,4 +67,68 @@ export default function ArticleClient({ article }: { article: Article }) {
       <Footer />
     </main>
   )
+}
+
+/** Bold a short "Label:" prefix so list items scan like the source documents. */
+function withLabel(text: string) {
+  const idx = text.indexOf(':')
+  if (idx > 0 && idx < 70) {
+    return (
+      <>
+        <strong>{text.slice(0, idx + 1)}</strong>
+        {text.slice(idx + 1)}
+      </>
+    )
+  }
+  return text
+}
+
+function ArticleBlock({ block }: { block: string }) {
+  const text = block.trim()
+  if (!text) return null
+  const lines = text.split('\n').map((l) => l.trim()).filter(Boolean)
+
+  if (text.startsWith('## ')) return <h2>{text.slice(3)}</h2>
+
+  const img = /^!\[([^\]]*)\]\(([^)]+)\)$/.exec(text)
+  if (img) {
+    return (
+      <figure className="blog-article-figure">
+        <img src={img[2]} alt={img[1]} loading="lazy" />
+      </figure>
+    )
+  }
+
+  if (lines.every((l) => l.startsWith('• '))) {
+    return (
+      <ul>
+        {lines.map((l, i) => (
+          <li key={i}>{withLabel(l.slice(2))}</li>
+        ))}
+      </ul>
+    )
+  }
+
+  if (lines.every((l) => l.startsWith('|'))) {
+    const rows = lines.map((l) =>
+      l.replace(/^\|/, '').replace(/\|$/, '').split('|').map((c) => c.trim()),
+    )
+    const [head, ...rest] = rows
+    return (
+      <div className="blog-article-table">
+        <table>
+          <thead>
+            <tr>{head.map((c, i) => <th key={i}>{c}</th>)}</tr>
+          </thead>
+          <tbody>
+            {rest.map((r, i) => (
+              <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )
+  }
+
+  return <p>{text}</p>
 }
