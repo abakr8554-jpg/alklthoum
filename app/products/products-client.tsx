@@ -22,16 +22,16 @@ const categories: ProductCategory[] = [
 // actually present in the seed catalogue are shown — see `availableCrops` below.
 type CropDef = { en: string; ar: string; match: string[]; cardImg?: string }
 const CROP_DEFS: CropDef[] = [
-  { en: 'Tomato', ar: 'الطماطم', match: ['Tomato'] },
-  { en: 'Pepper', ar: 'الفلفل', match: ['Pepper', 'Sweet Pepper', 'Hot Pepper', 'Processing Pepper'] },
-  { en: 'Melon', ar: 'الشمام', match: ['Melon'] },
+  { en: 'Tomato', ar: 'الطماطم', match: ['Tomato'], cardImg: '/images/crops/tomato.webp' },
+  { en: 'Pepper', ar: 'الفلفل', match: ['Pepper', 'Sweet Pepper', 'Hot Pepper', 'Processing Pepper'], cardImg: '/images/crops/pepper.webp' },
+  { en: 'Melon', ar: 'الشمام', match: ['Melon'], cardImg: '/images/crops/melon.webp' },
   { en: 'Cucumber', ar: 'الخيار', match: ['Cucumber'], cardImg: '/images/crops/cucumber.webp' },
-  { en: 'Eggplant', ar: 'الباذنجان', match: ['Eggplant'] },
-  { en: 'Watermelon', ar: 'البطيخ', match: ['Watermelon'] },
-  { en: 'Onion', ar: 'البصل', match: ['Onion'] },
-  { en: 'Cabbage', ar: 'الكرنب', match: ['Cabbage'] },
-  { en: 'Cauliflower', ar: 'القرنبيط', match: ['Cauliflower'] },
-  { en: 'Bean', ar: 'الفاصوليا', match: ['Bean'] },
+  { en: 'Eggplant', ar: 'الباذنجان', match: ['Eggplant'], cardImg: '/images/crops/eggplant.webp' },
+  { en: 'Watermelon', ar: 'البطيخ', match: ['Watermelon'], cardImg: '/images/crops/watermelon.webp' },
+  { en: 'Onion', ar: 'البصل', match: ['Onion'], cardImg: '/images/crops/onion.webp' },
+  { en: 'Cabbage', ar: 'الكرنب', match: ['Cabbage'], cardImg: '/images/crops/cabbage.webp' },
+  { en: 'Cauliflower', ar: 'القرنبيط', match: ['Cauliflower'], cardImg: '/images/crops/cauliflower.webp' },
+  { en: 'Bean', ar: 'الفاصوليا', match: ['Bean'], cardImg: '/images/crops/bean.webp' },
 ]
 
 // Category landing cards (shown before any category is picked)
